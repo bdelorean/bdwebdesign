@@ -121,7 +121,7 @@ const projects = [
 function Over() {
   useEffect(() => {
     const elements = document.querySelectorAll(
-      ".over-project-title.reveal-up, .over-photo-reveal.reveal-up"
+      ".over-project-title.reveal-up, .over-photo-reveal.reveal-up",
     );
 
     if (!elements.length) return;
@@ -137,7 +137,7 @@ function Over() {
       },
       {
         threshold: 0.2,
-      }
+      },
     );
 
     elements.forEach((element) => observer.observe(element));
@@ -153,16 +153,18 @@ function Over() {
             <Heading
               text={
                 <>
-                  Over <span>mij</span>
+                  Over <span>ons</span>
                 </>
               }
             />
             <Subheading
               subheading={
                 <>
-                  Webdesign met aandacht voor uitstraling, duidelijkheid en groei.
+                  Webdesign met aandacht voor uitstraling, duidelijkheid en
+                  groei.
                   <br />
-                  Voor ondernemers die professioneel online zichtbaar willen zijn.
+                  Voor ondernemers die professioneel online zichtbaar willen
+                  zijn.
                 </>
               }
               className="max-w-2xl"
@@ -195,12 +197,12 @@ function Over() {
             </p>
 
             <Title
-              title="Ik ontwerp websites die professioneel aanvoelen en vertrouwen uitstralen."
+              title="Wij ontwerpen websites die professioneel aanvoelen en vertrouwen uitstralen."
               className="mx-auto max-w-2xl text-center !text-white"
             />
 
             <Text
-              text="Ik ben een gepassioneerde webdesigner en ik help kleine en middelgrote bedrijven met een sterke, professionele online aanwezigheid. Geen standaard templates, maar websites die passen bij jouw merk, jouw stijl en jouw doelen."
+              text="Achter BD Webdesign sta ik: Bianca, een gepassioneerde webdesigner. Ik help kleine en middelgrote bedrijven met een sterke, professionele online aanwezigheid. Geen standaard templates, maar websites die passen bij jouw merk, jouw stijl en jouw doelen."
               className="mx-auto max-w-2xl text-center leading-8 !text-white/85 md:text-lg"
             />
 
@@ -229,10 +231,10 @@ function Over() {
 
       <section className="px-6 py-16 md:px-24 md:py-24">
         <div className="flex flex-col items-center gap-4 text-center">
-          <Title title="Bekijk mijn projecten" />
+          <Title title="Bekijk onze projecten" />
           <Text
-            text="Een selectie van websites die ik met zorg heb ontworpen voor verschillende ondernemers."
-            className="max-w-2xl leading-7"
+            text="Een selectie van websites die met zorg zijn ontworpen voor verschillende ondernemers."
+            className="max-w-xl leading-7"
           />
         </div>
 

@@ -1,14 +1,105 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
-    <title>bdwebdesign</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/siteIcon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BD Webdesign | Professionele websites voor ondernemers</title>
+  <meta name="description"
+    content="BD Webdesign ontwerpt professionele websites voor kleine en middelgrote bedrijven. Bekijk onze diensten, projecten en neem eenvoudig contact op." />
+  <link rel="canonical" href="https://bdwebdesignstudio.nl/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="BD Webdesign | Professionele websites voor ondernemers" />
+  <meta property="og:description"
+    content="BD Webdesign ontwerpt professionele websites voor kleine en middelgrote bedrijven. Bekijk onze diensten, projecten en neem eenvoudig contact op." />
+  <meta property="og:url" content="https://bdwebdesignstudio.nl/" />
+  <meta property="og:site_name" content="BD Webdesign" />
+  <meta property="og:image" content="https://bdwebdesignstudio.nl/siteIcon.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="BD Webdesign | Professionele websites voor ondernemers" />
+  <meta name="twitter:description"
+    content="BD Webdesign ontwerpt professionele websites voor kleine en middelgrote bedrijven. Bekijk onze diensten, projecten en neem eenvoudig contact op." />
+  <meta name="twitter:image" content="https://bdwebdesignstudio.nl/siteIcon.svg" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- cookies banner-silktide.com -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" id="silktide-consent-manager-css"
+    href="https://cdn.jsdelivr.net/gh/silktide/consent-manager@v2.0.0/silktide-consent-manager.css"
+    integrity="sha384-IO1E/jCrQXyH5rwcI0SXP7OXw47JFqQNDQcKhbFvqnL2IunBxxwE2Ne5XyAmCqKs" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/gh/silktide/consent-manager@v2.0.0/silktide-consent-manager.js"
+    integrity="sha384-j4NIMOecmtzMWe9GJADIIe5hTlHG63aiTQ/2XorW10RNyQJg+IU+xwFVDy45wBah"
+    crossorigin="anonymous"></script>
+  <script>
+    window.silktideConsentManager.init({
+      backdrop: {
+        show: true
+      },
+      icon: {
+        position: "bottomRight"
+      },
+      prompt: {
+        position: "bottomRight"
+      },
+      consentTypes: [
+        {
+          id: "noodzakelijk",
+          label: "Noodzakelijk",
+          description: "<p>Deze cookies zijn nodig om de website correct te laten werken en kunnen niet worden uitgeschakeld.</p>",
+          required: true
+        },
+        {
+          id: "analytisch",
+          label: "Analytisch",
+          description: "<p>Met deze cookies meten we het gebruik van de website via Google Analytics, zodat we de website kunnen verbeteren.</p>",
+          required: false,
+          gtag: "analytics_storage",
+          scripts: [
+            {
+              url: "https://www.googletagmanager.com/gtag/js?id=G-F4SL3N5X5C",
+              load: "async"
+            }
+          ],
+          onAccept: function () {
+            // Google Analytics 4 (G-F4SL3N5X5C)
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-F4SL3N5X5C', {
+              anonymize_ip: true
+            });
+          }
+        }
+      ],
+      text: {
+        prompt: {
+          description: "<p>Wij gebruiken cookies om onze website goed te laten werken. Met jouw toestemming gebruiken we ook analytische cookies via Google Analytics om inzicht te krijgen in het gebruik van de website en deze te verbeteren.</p>",
+          acceptAllButtonText: "Alles accepteren",
+          acceptAllButtonAccessibleLabel: "Accepteer alle cookies",
+          rejectNonEssentialButtonText: "Weigeren",
+          rejectNonEssentialButtonAccessibleLabel: "Niet-noodzakelijke cookies weigeren",
+          preferencesButtonText: "Voorkeuren",
+          preferencesButtonAccessibleLabel: "Cookievoorkeuren openen"
+        },
+        preferences: {
+          title: "Cookievoorkeuren",
+          description: "<p>Kies welke cookies je toestaat. Noodzakelijke cookies blijven altijd actief. Analytische cookies gebruiken we alleen met jouw toestemming.</p>",
+          saveButtonText: "Opslaan",
+          saveButtonAccessibleLabel: "Cookievoorkeuren opslaan",
+          creditLinkText: "Meer info",
+          creditLinkAccessibleLabel: "Meer informatie"
+        }
+      }
+    });
+  </script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
 </html>

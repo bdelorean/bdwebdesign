@@ -133,7 +133,7 @@ function Footer() {
           </div>
           <div className="mb-1 flex items-center gap-2">
             <img src={phoneIcon} alt="" className="h-4 w-4" />
-            <p>+31 6 12345678</p>
+            <p>+31 6 26 23 96 78</p>
           </div>
           <div className="flex items-center gap-2">
             <img src={locationIcon} alt="" className="h-4 w-4" />
@@ -145,6 +145,14 @@ function Footer() {
           <p className="mb-1 font-bold">Informatie:</p>
           <p>KVK: 91044555</p>
           <p>BTW: NL004709416B13</p>
+          <Link to="/privacy-policy" className={getMenuLinkClass("/privacy-policy")}>
+            Privacy Policy
+            <span className={getMenuUnderlineClass("/privacy-policy")} />
+          </Link>
+          <Link to="/cookie-policy" className={getMenuLinkClass("/cookie-policy")}>
+            Cookie Policy
+            <span className={getMenuUnderlineClass("/cookie-policy")} />
+          </Link>
         </div>
       </div>
       <div className="border-t border-primary/10 px-6 py-5 text-center text-sm text-primary/70 md:px-24">

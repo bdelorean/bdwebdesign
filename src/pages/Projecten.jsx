@@ -66,7 +66,7 @@ function Projecten() {
       <Project
         image={promoSpik}
         imageAlt="Website preview van Spik & Span met Simona"
-        imageClassName="h-[500px] md:h-[750px]"
+        imageClassName="md:h-[750px]"
         badge="SCHOONMAAK BEDRIJF"
         title="Web design voor Spik & Span met Simona"
         text={`Spik en Span met Simona is een bedrijf dat professionele schoonmaakdiensten aanbiedt. Voor dit project heb ik eerst de doelgroep geanalyseerd, waarna de website is ontworpen met een duidelijke focus op deze doelgroep, zonder het elegante en vrouwelijke karakter te verliezen.
@@ -89,7 +89,7 @@ Samen met de klant zijn de diensten logisch gestructureerd, zodat bezoekers eenv
       <Project
         image={promoMartinus}
         imageAlt="Website preview van Martinus Alle Klussen"
-        imageClassName="h-[500px] md:h-[750px]"
+        imageClassName="md:h-[750px]"
         badge="BOUW BEDRIJF"
         title="Website voor Martinus Alle Klussen"
         text={`Martinus Alle Klussen is een bouwbedrijf dat complete renovatiediensten aanbiedt voor zowel binnen- als buitenwerk. De wens van de klant was een eenvoudige website die snel en duidelijk de juiste informatie overbrengt aan potentiële klanten.

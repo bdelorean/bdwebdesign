@@ -192,3 +192,72 @@ span{
     margin-top: 16px;
   }
 }
+
+/* Cookies styles */
+#stcm-banner{
+  background-color: #f9fafb;
+}
+#stcm-banner p{
+  color: #1a1a1a;
+}
+.stcm-accept-all{
+  background-color: #9B1C27 !important;
+  border: 2px solid #f9fafb !important;
+  transition: all 0.3s ease;
+  color: #f9fafb !important;
+}
+.stcm-accept-all:hover{
+  border-color: #9B1C27 !important;
+}
+.stcm-reject-all{
+  background-color: unset !important;
+  border: 2px solid #9B1C27 !important;
+  color: #9B1C27 !important;
+}
+.stcm-reject-all:hover{
+  background-color: #9B1C27 !important;
+  color: #f9fafb !important;
+}
+
+.stcm-preferences-button span {
+ transition: transform 0.2s ease;
+}
+
+.stcm-preferences-button span:hover{
+  transform: scale(1.03) !important;
+  color: #9B1C27 !important;
+  font-weight: 400;
+}
+
+.stcm-logo{
+  display: none !important;
+}
+
+.stcm-accept-all:focus,
+.stcm-accept-all:focus-visible {
+  box-shadow: none !important;
+}
+
+#stcm-icon{
+  background-color: #9B1C27 !important;
+}
+#stcm-icon svg {
+  fill: #f9fafb !important;
+}
+
+/* hero mobile animation */
+.hero-mobile-bg {
+  opacity: 0.1;
+  animation: heroMobileBgFadeIn 1.2s ease-out 0.3s forwards;
+}
+
+@keyframes heroMobileBgFadeIn {
+  from {
+    opacity: 0.1;
+  }
+
+  to {
+    opacity: 0.3;
+  }
+}
+

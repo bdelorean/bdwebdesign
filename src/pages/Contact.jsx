@@ -13,7 +13,7 @@ const formspreeEndpoint = "https://formspree.io/f/meevoeoj";
 const whatsappLink =
   "https://wa.me/31626239678?text=Hoi!%20Ik%20wil%20graag%20meer%20weten%20over%20een%20website%20voor%20mijn%20bedrijf.";
 const mailAddress = "info@bdwebdesignstudio.nl";
-const phoneNumber = "+31 6 12345678";
+const phoneNumber = "+31 6 26 23 96 78";
 
 const contactDetails = [
   {

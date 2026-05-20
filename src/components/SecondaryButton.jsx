@@ -17,7 +17,7 @@ function SecondaryButton({ to, href, text }) {
   return (
     <Link
       to={to}
-      className="border-2 border-primary text-primary font-heading text-lg px-9 py-4 rounded-xl font-semibold transition-all duration-300 ease-out hover:bg-primary hover:text-textWhite"
+      className="text-center border-2 border-primary text-primary font-heading text-lg px-9 py-4 rounded-xl font-semibold transition-all duration-300 ease-out hover:bg-primary hover:text-textWhite"
     >
       {text}
     </Link>

@@ -28,18 +28,16 @@ function HowItWorksSection() {
   }, []);
 
   return (
-    <div className="relative flex flex-col overflow-hidden bg-primary/5 md:p-24">
+    <div className="relative flex flex-col bg-primary/5 md:overflow-hidden md:p-24">
       <div className="how-it-works-mobile-reveal absolute inset-0 hidden bg-[url('/images/howitworks-bgsection.webp')] bg-cover bg-center bg-no-repeat md:block" />
-      <div className="relative md:hidden">
+      <div className="sticky top-0 h-screen overflow-hidden md:hidden">
         <img
           src="/images/howitworks-bgsection.webp"
           alt=""
-          className="how-it-works-mobile-reveal h-[80vh] w-full object-cover object-right-top"
+          className="how-it-works-mobile-reveal h-full w-full object-cover object-right-top"
         />
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-[rgba(229,231,235,0.24)] backdrop-blur-[28px] [mask-image:linear-gradient(to_top,black_18%,rgba(0,0,0,0.92)_38%,rgba(0,0,0,0.55)_68%,transparent_100%)]" />
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-[linear-gradient(to_bottom,rgba(229,231,235,0),rgba(229,231,235,0.82)_72%,rgba(229,231,235,0.98)_100%)]" />
       </div>
-      <div className="relative px-6 py-16 md:p-0">
+      <div className="shadow-2xl relative z-10 -mt-10 mx-5 rounded-t-[2rem] bg-gray-50/90 px-6 py-16 backdrop-blur-sm md:mt-0 md:rounded-none md:bg-transparent md:p-0 md:backdrop-blur-0 md:shadow-none">
         <Title title="Hoe het werkt?" />
         <section className="flex flex-col gap-8 md:gap-10">
           <Step

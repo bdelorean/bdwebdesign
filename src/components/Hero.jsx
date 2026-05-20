@@ -1,7 +1,7 @@
 import React, { useEffect } from "react";
 import Heading from "./Heading";
 import Subheading from "./Subheading";
-import heroPerson from "../assets/images/heroPerson.webp";
+import heroPerson from "../assets/images/LastCtaGirl.webp";
 import PrimaryButton from "./PrimaryButton";
 import SecondaryButton from "./SecondaryButton";
 import heroMockup from "../assets/images/heroMockup.webp";
@@ -35,8 +35,14 @@ function Hero() {
   }, []);
 
   return (
-    <div className="flex flex-col md:flex-row items-center justify-between px-6 py-16 gap-12 md:px-24 md:pt-24">
-      <div className="max-w[740px] flex flex-col gap-8">
+    <div className="relative  flex flex-col md:flex-row items-center justify-between px-6 pt-16 pb-28 gap-12 md:px-24 md:pt-24 md:py-0">
+      <img
+        src="/images/LastCtaGirl.webp"
+        alt=""
+        aria-hidden="true"
+        className="hero-mobile-bg pointer-events-none absolute right-[-190px] top-80 z-0 block -translate-y-1/2 md:hidden"
+      />
+      <div className="relative z-10 max-w[740px] flex flex-col gap-8">
         <Heading 
         text={<>
         Laat je website voor<br /> 
@@ -60,11 +66,11 @@ function Hero() {
           <SecondaryButton to="/projecten" text="Bekijk portfolio" />
         </div>
       </div>
-      <div className="relative md:w-[415px]">
+      <div className="relative z-10 md:w-[415px]">
         <img
           src={heroPerson}
           alt="girl with laptop in the hands"
-          className="drop-shadow-[0_0_60px_rgba(0,0,0,0.12)] w-full h-auto"
+          className="drop-shadow-[0_0_60px_rgba(0,0,0,0.12)] w-full h-auto hidden md:block"
         />
         <img
           src={heroMockup}
