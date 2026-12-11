@@ -156,6 +156,7 @@ function Footer() {
         </div>
       </div>
       <div className="border-t border-primary/10 px-6 py-5 text-center text-sm text-primary/70 md:px-24">
+        <p className="mb-2 font-semibold text-accent">Test deploy automat ✓</p>
         © 2026 BD Webdesign. Alle rechten voorbehouden.
       </div>
     </footer>
